@@ -1,64 +1,3 @@
-<<<<<<< HEAD
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
-
-## About Laravel
-
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
-
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
-
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
-
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-=======
 🛍️ AI-Powered E-Commerce Website
 
 An intelligent and modern e-commerce web application integrated with Google's Gemini AI. The platform combines essential online shopping functionalities with an AI-powered shopping assistant to help users discover products, understand product features, compare items, and receive personalized recommendations.
@@ -80,4 +19,280 @@ Add-to-cart functionality.
 Update and remove cart items.
 Automatic cart total calculation.
 Dummy checkout process.
->>>>>>> 7d9941f602425687d1ccd87333f9ec1b8130705e
+JSON-based product dataset.
+🤖 AI-Powered Features
+Gemini-powered shopping assistant.
+AI product recommendations.
+Product feature explanations.
+Product comparisons.
+Budget-based product suggestions.
+Context-aware shopping conversations.
+🔐 Security & AI Cost Management
+Gemini API key stored securely on the backend.
+No direct frontend-to-Gemini API communication.
+Configurable input and output token limits.
+API request rate limiting.
+Input validation and sanitization.
+AI-generated product ID verification.
+Controlled error handling.
+Secure environment configuration.
+Protection against sensitive credential exposure.
+🧰 Technology Stack
+Component	Technology
+Frontend	HTML5
+Styling	CSS3
+Frontend Logic	Vanilla JavaScript
+Backend	Laravel / PHP
+AI Model	Google Gemini 3.1 Flash-Lite
+Product Data	Dummy JSON
+API Communication	Fetch API
+AI Integration	Gemini API
+Configuration	Laravel Environment Variables
+🏗️ Application Architecture
+text
+                 CUSTOMER
+                    |
+                    v
+             FRONTEND WEBSITE
+              HTML / CSS / JS
+                    |
+                    v
+              LARAVEL BACKEND
+                    |
+          +---------+---------+
+          |         |         |
+          v         v         v
+       Product     Cart     Checkout
+       Service    Service    Service
+          |
+          v
+      PRODUCT JSON
+          |
+          |
+          v
+       AI CONTROLLER
+          |
+          v
+      GEMINI SERVICE
+          |
+          v
+    GEMINI FLASH-LITE
+          |
+          v
+    RESPONSE VALIDATION
+          |
+          v
+       FRONTEND UI
+
+📂 Project Structure
+
+The planned application structure:
+
+text
+AI-Ecommerce/
+│
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   │   ├── ProductController.php
+│   │   │   ├── CartController.php
+│   │   │   └── AIChatController.php
+│   │   │
+│   │   └── Requests/
+│   │       └── AIChatRequest.php
+│   │
+│   └── Services/
+│       ├── GeminiService.php
+│       ├── ProductService.php
+│       └── ProductRecommendationService.php
+│
+├── config/
+│   └── services.php
+│
+├── resources/
+│   ├── data/
+│   │   └── products.json
+│   │
+│   └── views/
+│
+├── public/
+│   ├── css/
+│   │   └── style.css
+│   │
+│   └── js/
+│       ├── app.js
+│       └── ai-chat.js
+│
+├── routes/
+│   ├── api.php
+│   └── web.php
+│
+├── tests/
+│
+├── .env.example
+├── .gitignore
+└── README.md
+
+
+Note: The structure may vary depending on the final implementation.
+
+⚙️ Installation & Setup
+1. Clone the Repository
+bash
+git clone https://github.com/pradnyashindhe06/project.git
+
+2. Navigate to the Project
+bash
+cd project
+
+3. Install Dependencies
+bash
+composer install
+
+4. Configure Environment
+
+Copy the example environment file:
+
+bash
+cp .env.example .env
+
+
+For Windows PowerShell:
+
+powershell
+Copy-Item .env.example .env
+
+
+Generate the Laravel application key:
+
+bash
+php artisan key:generate
+
+5. Configure Gemini API
+
+Add your Gemini API credentials to your local .env file:
+
+env
+GEMINI_API_KEY=your_actual_gemini_api_key
+GEMINI_MODEL=gemini-3.1-flash-lite
+
+
+Get your API key from:
+
+https://aistudio.google.com/apikey
+
+Never upload your actual .env file or API credentials to GitHub.
+
+6. Start the Laravel Server
+bash
+php artisan serve
+
+
+Open the application at:
+
+http://127.0.0.1:8000
+
+🔌 API Endpoints
+Method	Endpoint	Description
+GET	/api/products	Get all products
+GET	/api/products/{id}	Get product details
+GET	/api/products/search	Search products
+POST	/api/ai/chat	AI shopping assistant
+POST	/api/ai/recommendations	AI recommendations
+POST	/api/cart/add	Add product to cart
+GET	/api/cart	Get cart
+POST	/api/cart/update	Update cart
+POST	/api/checkout	Dummy checkout
+🧠 AI Safety & Reliability
+
+The application follows several AI safety principles:
+
+AI responses are grounded in backend-provided product information.
+AI cannot create or modify actual product prices.
+Product recommendations are validated against the product dataset.
+Unknown product information is handled with a controlled fallback.
+User input is treated as untrusted data.
+AI-generated responses are validated before displaying recommendations.
+API usage is restricted through configurable limits.
+Sensitive credentials remain on the backend.
+
+If verified product information is unavailable, the assistant responds:
+
+"I don't have enough verified product information to answer that."
+
+💰 AI Usage Management
+
+Initial configurable limits:
+
+Parameter	Limit
+Maximum input tokens	4,000
+Maximum output tokens	500
+Maximum message length	1,500 characters
+Conversation history	6 messages
+Requests per minute	10
+Requests per day	100
+Automatic retries	1
+
+Actual token consumption should be monitored through the Gemini API usage metadata where supported.
+
+🧪 Testing
+
+Run Laravel tests:
+
+bash
+php artisan test
+
+
+Testing should cover:
+
+Product listing and search.
+Cart operations.
+Checkout validation.
+Gemini API integration.
+Invalid AI responses.
+Product ID verification.
+Request rate limiting.
+Missing API credentials.
+AI service failure handling.
+
+Use mocked AI responses for automated tests to avoid unnecessary API costs.
+
+🔮 Future Enhancements
+MySQL database integration.
+User registration and authentication.
+Admin dashboard.
+Real payment gateway integration.
+Order tracking.
+Product inventory management.
+Persistent shopping carts.
+Advanced AI product recommendations.
+Personalized shopping experiences.
+Product review and rating system.
+🔒 Security Notice
+
+This project uses environment-based configuration for sensitive credentials.
+
+Never commit:
+
+.env files.
+Gemini API keys.
+Google Cloud service account credentials.
+Private keys or passwords.
+
+Use .env.example with placeholder values only.
+
+👨‍💻 Project Information
+
+Project Name: AI-Powered E-Commerce Website
+
+Category: Full-Stack Web Development / Artificial Intelligence
+
+Backend: Laravel & PHP
+
+Frontend: HTML, CSS & JavaScript
+
+AI Model: Google Gemini 3.1 Flash-Lite
+
+Data Source: Dummy JSON Dataset
+
+⭐ If you find this project useful, consider giving the repository a star!
